@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Salut, moi c’est Yanis Ael
+# 👋 Salut, moi c’est Leudjeu Njiatcha Yanis Ael
 
 ### Étudiant en informatique · Développement full-stack · Réseaux · Cybersécurité
 
