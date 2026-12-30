@@ -35,46 +35,12 @@ Here are some ideas to get you started:
 - **[LMS Pro](https://github.com/LeudjeuNjiatcha-YanisAel/LMS---Pro)** — Plateforme d'apprentissage en ligne complète (étudiants, professeurs, admin, certificats) en PHP/PostgreSQL, Dockerisée et déployable sur Render.
 - **[Jarvis](https://github.com/LeudjeuNjiatcha-YanisAel/Jarvis)** — Assistant IA vocal en Python : reconnaissance et synthèse vocales, moteur LLM, contrôle système et compétences modulaires.
 - **[StreamLive](https://github.com/LeudjeuNjiatcha-YanisAel/Stream-live)** — Interface moderne de streaming sportif en direct/rediffusion avec React, TypeScript, Tailwind CSS et lecteur HLS.js (sources libres uniquement).
-- **[PsychoBot / Bots](https://github.com/LeudjeuNjiatcha-YanisAel/Bot-Telegram)** — Bots Telegram et WhatsApp multifonctions (IA, automatisation, outils de groupe).
+- **[Bots](https://github.com/LeudjeuNjiatcha-YanisAel/Bot-Telegram)** — Bots Telegram et WhatsApp multifonctions (IA, automatisation, outils de groupe).
 
 ### 📫 Me contacter
-- LinkedIn : [Ton lien LinkedIn]
-- Email pro : [crée une adresse dédiée type yanis.dev@... plutôt que de mettre ton perso]
+- LinkedIn : 
+- Email pro :
 
 <!-- Optionnel : décommente quand tu auras quelques badges publics -->
-<!-- ### 🏆 GitHub Achievements -->
-2. Exemple de README pour un projet épinglé (modèle à adapter à LMS---Pro, Jarvis, etc.)
-# LMS Pro — Plateforme d'enseignement en ligne
-
-![PHP](https://img.shields.io/badge/PHP-8.x-777BB4) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1) ![Docker](https://img.shields.io/badge/Docker-ready-2496ED) ![License: MIT](https://img.shields.io/badge/License-MIT-yellow)
-
-Plateforme d'apprentissage (LMS) avec 3 espaces (étudiant, professeur, administrateur), gestion de cours en PDF, évaluations et génération de certificats.
-
-## 📸 Aperçu
-![Page d'accueil](./docs/screenshots/accueil.png)
-![Tableau de bord](./docs/screenshots/dashboard.png)
-
-## ✨ Fonctionnalités
-- Inscription et authentification sécurisée (3 rôles : étudiant, enseignant, admin)
-- Consultation de cours et lecteur PDF intégré
-- Évaluations, suivi de progression et délivrance de certificats
-- Déploiement automatisé via Docker + Render (import du schéma PostgreSQL au premier démarrage)
-
-## 🧰 Stack
-PHP · PostgreSQL · HTML/CSS/JavaScript · Docker · Render
-
-## 🚀 Installation rapide (Docker)
-\`\`\`bash
-git clone https://github.com/LeudjeuNjiatcha-YanisAel/LMS---Pro.git
-cd LMS---Pro
-cp .env.example .env   # puis remplis les valeurs de ta base locale
-docker build -t lms-pro .
-docker run -p 8080:80 --env-file .env lms-pro
-\`\`\`
-Ouvre ensuite `http://localhost:8080`.
-
-## 🔐 Sécurité
-Les identifiants et secrets sont lus depuis les variables d'environnement (jamais commités). Les fichiers uploadés par les utilisateurs (`api/uploads/`) ne sont pas versionnés.
-
-## 📄 Licence
+ ### 🏆 GitHub Achievements
 Distribué sous licence MIT.
