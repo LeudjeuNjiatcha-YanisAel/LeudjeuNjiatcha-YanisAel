@@ -4,13 +4,13 @@
 
 ### Étudiant en informatique · Développement full-stack · Réseaux · Cybersécurité
 
-Je conçois des applications et des outils utiles, tout en m’intéressant à l’administration des réseaux et à la sécurité des systèmes.
+Je conçois des applications et des outils utiles. Mes compétences couvrent aussi l’administration des réseaux et la sécurité des systèmes.
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.linux.org/)
 [![Réseaux](https://img.shields.io/badge/Réseaux-0A66C2?style=for-the-badge&logo=cisco&logoColor=white)](#-domaines)
-[![Cybersécurité](https://img.shields.io/badge/Cybersécurité-111827?style=for-the-badge&logo= kali linux&logoColor=white)](#-domaines)
+[![Cybersécurité](https://img.shields.io/badge/Cybersécurité-111827?style=for-the-badge&logo=owasp&logoColor=white)](#-domaines)
 
 </div>
 
@@ -18,8 +18,8 @@ Je conçois des applications et des outils utiles, tout en m’intéressant à l
 
 - 🎓 Étudiant en informatique, curieux et toujours en apprentissage.
 - 💻 Je développe des applications web full-stack, des bots et des outils en Python et JavaScript.
-- 🌐 Je m’intéresse à l’administration des réseaux et au fonctionnement des systèmes.
-- 🔐 La sécurité des systèmes et des applications fait aussi partie de mes domaines d’intérêt et de pratique.
+- 🌐 Compétences en réseaux informatiques et en administration des systèmes.
+- 🔐 Je m’intéresse à la sécurité des systèmes et des applications, avec une approche responsable.
 - ⚙️ J’aime automatiser, expérimenter et transformer une idée en projet concret.
 
 ## 🧭 Domaines
